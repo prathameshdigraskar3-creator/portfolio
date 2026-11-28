@@ -1,0 +1,185 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #080f1e;
+    color: #ffffff;
+}
+
+/* Navigation */
+
+header {
+    width: 100%;
+    padding: 22px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #0c1629;
+    border-bottom: 1px solid #1e3150;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+header h2 {
+    font-size: 27px;
+    color: #38bdf8;
+    font-weight: 700;
+}
+
+nav {
+    display: flex;
+    gap: 22px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    text-decoration: none;
+    color: #cbd5e1;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+nav a:hover,
+nav a.active {
+    color: #38bdf8;
+}
+
+/* Home Section */
+
+.home {
+    min-height: 88vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 70px 10%;
+    gap: 40px;
+}
+
+.home-content {
+    max-width: 600px;
+}
+
+.home-content h3 {
+    font-size: 23px;
+    color: #38bdf8;
+}
+
+.home-content h1 {
+    font-size: 48px;
+    margin: 12px 0;
+    line-height: 1.2;
+}
+
+.home-content h2 {
+    font-size: 23px;
+    color: #94a3b8;
+    margin-bottom: 20px;
+}
+
+.home-content p {
+    color: #aebbd0;
+    line-height: 1.8;
+}
+
+.profile img {
+    width: 310px;
+    height: 310px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid #38bdf8;
+    box-shadow: 0 0 35px #0ea5e955;
+}
+
+/* Button */
+
+.btn {
+    display: inline-block;
+    margin-top: 28px;
+    padding: 13px 28px;
+    background: #38bdf8;
+    color: #08111f;
+    text-decoration: none;
+    font-weight: 600;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #ffffff;
+    transform: translateY(-3px);
+}
+
+/* Other Pages */
+
+.page {
+    min-height: 85vh;
+    padding: 75px 10%;
+}
+
+.page h1 {
+    font-size: 38px;
+    color: #38bdf8;
+    margin-bottom: 30px;
+}
+
+.page p {
+    color: #b7c4d8;
+    line-height: 1.9;
+    font-size: 16px;
+}
+
+.card {
+    background: #111f35;
+    padding: 28px;
+    margin: 20px 0;
+    border: 1px solid #243c5e;
+    border-radius: 14px;
+    max-width: 750px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: #38bdf8;
+}
+
+.card h2,
+.card h3 {
+    color: #38bdf8;
+    margin-bottom: 12px;
+}
+
+/* Mobile Responsive */
+
+@media(max-width: 900px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        justify-content: center;
+    }
+
+    .home {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+
+    .home-content h1 {
+        font-size: 34px;
+    }
+
+    .profile img {
+        width: 230px;
+        height: 230px;
+    }
+}
